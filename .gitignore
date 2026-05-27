@@ -64,5 +64,13 @@ MemoryCaptures/
 /Library/PackageCache
 /Library/PackageManager
 
+# Large TerrainTextures files that exceed GitHub file size limits
+Assets/TerrainTexturesPackFree/TerrainTextures/GrassUV01.png
+Assets/TerrainTexturesPackFree/TerrainTextures/GrassUV02.png
+Assets/TerrainTexturesPackFree/TerrainTextures/GrassUV01_N.png
+Assets/TerrainTexturesPackFree/TerrainTextures/GrassUV02_N.png
+Assets/TerrainTexturesPackFree/TerrainTextures/GroundDryLeaves01.png
+Assets/TerrainTexturesPackFree/TerrainTextures/GroundDryLeaves01_N.png
+
 # Uncomment if you wish to ignore the auto-generated JetBrains Rider files
 # .idea/
